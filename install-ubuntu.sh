@@ -38,16 +38,6 @@ sudo snap install nvim --classic
 [ -d "$HOME/.cache/nvim" ] && mv "$HOME/.cache/nvim" "$HOME/.cache/nvim.bak"
 git clone https://github.com/e9wikner/astronvim-config.git ~/.config/nvim
 
-# Nerd Font used by alacritty
-mkdir -p $HOME/.local/share/fonts
-curl -Lo /tmp/CascadiaCode.zip https://github.com/ryanoasis/nerd-fonts/releases/latest/download/CascadiaCode.zip
-unzip -oq /tmp/CascadiaCode.zip -d $HOME/.local/share/fonts/CascadiaCode
-rm /tmp/CascadiaCode.zip
-fc-cache -f
-
-# tree-sitter CLI (AstroNvim)
-sudo npm install -g tree-sitter-cli
-
 # lazygit
 LAZYGIT_VERSION=$(curl -s "https://api.github.com/repos/jesseduffield/lazygit/releases/latest" | grep -Po '"tag_name": "v\K[^"]*')
 curl -Lo lazygit.tar.gz "https://github.com/jesseduffield/lazygit/releases/latest/download/lazygit_${LAZYGIT_VERSION}_Linux_x86_64.tar.gz"
@@ -59,3 +49,6 @@ ln -si $DIR/.config/lazygit $HOME/.config/lazygit
 
 # Opencode
 curl -fsSL https://opencode.ai/install | bash
+
+# Idempotent steps (fonts, shortcuts, login service)
+"$DIR/post-install-ubuntu.sh"
