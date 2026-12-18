@@ -103,7 +103,6 @@ info "Creating symlinks..."
 backup_and_link "$MYCONF_DIR/.zshrc"              "$HOME/.zshrc"
 backup_and_link "$MYCONF_DIR/.config/alacritty"   "$XDG_CONFIG_HOME/alacritty"
 backup_and_link "$MYCONF_DIR/.tmux.conf"          "$HOME/.tmux.conf"
-backup_and_link "$MYCONF_DIR/.rgrc"               "$HOME/.rgrc"
 
 echo ""
 

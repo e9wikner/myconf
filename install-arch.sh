@@ -76,7 +76,6 @@ info "Creating symlinks..."
 backup_and_link "$MYCONF_DIR/.config/fish/config.fish"  "$XDG_CONFIG_HOME/fish/conf.d/myconf.fish"
 backup_and_link "$MYCONF_DIR/.config/fish/functions"    "$XDG_CONFIG_HOME/fish/functions"
 backup_and_link "$MYCONF_DIR/.tmux.conf"                "$HOME/.tmux.conf"
-backup_and_link "$MYCONF_DIR/.rgrc"                     "$HOME/.rgrc"
 
 echo ""
 

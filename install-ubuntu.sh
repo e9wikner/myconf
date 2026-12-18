@@ -22,7 +22,6 @@ sudo snap install alacritty --classic
 mkdir -p $HOME/.config
 ln -si $DIR/.config/alacritty $HOME/.config/alacritty
 ln -si $DIR/.tmux.conf $HOME/.tmux.conf
-ln -si $DIR/.rgrc $HOME/.rgrc
 
 # fish
 mkdir -p $HOME/.config/fish/conf.d

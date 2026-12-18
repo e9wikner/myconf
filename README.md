@@ -27,7 +27,6 @@ On the Arch home server, the `e9wikner` account is set up by
 | `.config/fish/config.fish`  | `~/.config/fish/conf.d/myconf.fish` |
 | `.config/fish/functions/`   | `~/.config/fish/functions`          |
 | `.tmux.conf`                | `~/.tmux.conf`                      |
-| `.rgrc`                     | `~/.rgrc`                           |
 
 fish is the login shell on the server; there is no alacritty or font install
 (the laptop terminal renders those). Neovim config is cloned over HTTPS from
@@ -53,7 +52,6 @@ The following need to be installed manually:
 | `.zshrc`             | `~/.zshrc`               |
 | `.config/alacritty/` | `~/.config/alacritty`    |
 | `.tmux.conf`         | `~/.tmux.conf`           |
-| `.rgrc`              | `~/.rgrc`                |
 
 Neovim config is cloned separately from [astronvim-config](https://github.com/e9wikner/astronvim-config) into `~/.config/nvim`.
 
